@@ -40,6 +40,8 @@ item:
 
     - Improvisation skills for researchers
 
+    - Leadership skills for postdocs
+
     - Life Balance
 
     - Negotiating successfully to a win-win result
