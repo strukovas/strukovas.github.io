@@ -6,17 +6,17 @@ title: Academic service
 subtitle: null
 date_format: Jan 2006
 item:
-- title: 'Lunch seminar: Interactive free text analysis'
-  date_label: '5 November 2026'
-  description: 'Co-presented "Interactive free text analysis: Exploring literature and patient narratives" with Sintieh Ekongfeyin as part of the Making Data Shiny lunch seminar series.'
-  organization: Epidemiology, Biostatistics and Prevention Institute, University of Zurich
-  date_start: ''
-  date_end: ''
 - title: Teaching - Digital Health in Practice
   date_label: '2026'
   description: I teach students how to work with and combine different types of health data, including structured self-reports, speech and free-text narratives. I present SpHeRe and demonstrate how to explore health narratives through keyword, sentiment and emotion analysis, and interpret the results alongside other health measurements.
   organization: University of Zurich (UZH)
   organization_url: https://www.uzh.ch/en.html
+  date_start: ''
+  date_end: ''
+- title: 'Lunch seminar: Interactive free text analysis'
+  date_label: '5 November 2026'
+  description: 'Co-presented &quot;Interactive free text analysis: Exploring literature and patient narratives&quot; with Sintieh Ekongfeyin as part of the Making Data Shiny lunch seminar series.'
+  organization: Epidemiology, Biostatistics and Prevention Institute, University of Zurich
   date_start: ''
   date_end: ''
 - title: Thesis co-supervision
