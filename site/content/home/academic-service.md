@@ -35,6 +35,11 @@ item:
   organization: University of Zurich & University of Murcia
   date_start: ''
   date_end: ''
+- title: Technical Program Committee reviewer
+  organization: IEEE Global Engineering Education Conference (EDUCON 2027)
+  date_label: '2027'
+  date_start: ''
+  date_end: ''
 - title: Mentor for Refugee seeking higher education in Switzerland
   url: ''
   organization: SEET
@@ -42,11 +47,6 @@ item:
   date_start: '2024-05-01'
   date_end: '2025-05-01'
   description: ''
-- title: Technical Program Committee reviewer
-  organization: IEEE Global Engineering Education Conference (EDUCON 2027)
-  date_label: '2027'
-  date_start: ''
-  date_end: ''
 - title: Program committee of the European Conference on Technology Enhanced Learning
   url: ''
   organization: EATEL
