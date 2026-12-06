@@ -36,7 +36,7 @@ item:
   date_start: ''
   date_end: ''
 - title: Technical Program Committee reviewer
-  organization: IEEE Global Engineering Education Conference (EDUCON 2027)
+  organization: IEEE Global Engineering Education Conference (EDUCON)
   date_label: '2027'
   date_start: ''
   date_end: ''
