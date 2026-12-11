@@ -32,6 +32,8 @@ item:
   date_end: ''
   description: '- Appointment Training
 
+    - [Design thinking: Bringing your research into society through design](https://www.skills.grc.uzh.ch/en/TeilnehmerAnmeldung/Details/1529196)
+
     - Entrepreneurial Skills: From research to impact: An introductory workshop for the natural sciences
 
     - Exploring AI for science communication
